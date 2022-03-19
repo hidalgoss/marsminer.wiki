@@ -1,1 +1,3 @@
-[Clustering.pdf](https://github.com/hidalgoss/marsminer/files/8307366/Clustering.pdf)
+
+[Clustering.pdf](https://github.com/hidalgoss/marsminer/files/8309527/Clustering.pdf)
+
